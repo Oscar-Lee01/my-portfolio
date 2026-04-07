@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Oscar | Frontend Developer</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <div id="loader">Oscar Lee ...</div>
+    
+  <!-- Overlay -->
+  <div class="overlay" id="overlay"></div>
+
+  <nav class="navbar">
+    <h2 class="logo">Oscar .</h2>
+
+    <!-- Mobile menu -->
+    <div class="menu" id="menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <section id="home" class="home fade-in">
+    <h1>Hi, I'm Oscar</h1>
+    <p>Frontend Developer building clean, interactive web apps.</p>
+
+    <a href="#projects" class="btn">View My Work</a>
+    </section>
+  </header>
+
+
+  <!-- PROJECTS -->
+  <section id="projects" class="projects fade-in">
+    <h2>Featured Projects</h2>
+
+    <div class="projects-grid">
+
+      <!-- WEATHER APP -->
+      <div class="project-card">
+
+        <!-- <video controls class="modal-video">
+          <source src="./assets/videos/weather-app-vid/weather-app.mp4" alt="Weather App Demo" type="video/mp4">
+        </video> -->
+        
+        <img src="./assets/images/weather-app-img/weather-app1.png" alt="Weather App Screenshot"
+        class="project-img"
+        data-images="./assets/images/weather-app-img/weather-app1.png,
+        ./assets/images/weather-app-img/weather-app2.png,
+        ./assets/images/weather-app-img/weather-app3.png,
+        ./assets/images/weather-app-img/weather-app4.png,
+        ./assets/images/weather-app-img/weather-app5.png,
+        ./assets/images/weather-app-img/weather-app6.png">
+
+
+        <div class="project-info">
+          <h3>Weather App</h3>
+          <p>Real-time weather app using API and geolocation.</p>
+
+          <div class="project-links">
+            <a href="https://oscar-lee01.github.io/weather-app/" target="_blank">Live</a>
+            <a href="https://github.com/Oscar-Lee01/weather-app" target="_blank">Code</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- POMODORO -->
+      <div class="project-card">
+
+        <!-- <video controls class="modal-video">
+          <source src="./assets/videos/pomodoro-app-vid/pomodoro-timer.mp4" alt="Pomodoro Timer Demo" type="video/mp4">
+        </video> -->
+        
+        <img src="assets/images/pomodoro-app-img/pomodoro-timer1.png" alt="Pomodoro Timer Screenshot"
+        class="project-img"
+        data-images="assets/images/pomodoro-app-img/pomodoro-timer1.png,
+        assets/images/pomodoro-app-img/pomodoro-timer2.png,
+        assets/images/pomodoro-app-img/pomodoro-timer3.png,
+        assets/images/pomodoro-app-img/pomodoro-timer4.png,
+        assets/images/pomodoro-app-img/pomodoro-timer5.png,
+        assets/images/pomodoro-app-img/pomodoro-timer6.png,
+        assets/images/pomodoro-app-img/pomodoro-timer7.png,
+        assets/images/pomodoro-app-img/pomodoro-timer8.png">
+
+
+        <div class="project-info">
+          <h3>Pomodoro Timer</h3>
+          <p>Productivity timer with session tracking, sound alerts & animations.</p>
+
+          <div class="project-links">
+            <a href="https://oscar-lee01.github.io/pomodoro-timer/" target="_blank">Live</a>
+            <a href="https://github.com/Oscar-Lee01/pomodoro-timer" target="_blank">Code</a>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- PORTFOLIO -->
+      <div class="project-card">
+        
+        <img src="assets/images/portfolio-img/portfolio-img1.png" alt="Portfolio Website Screenshot"
+        class="project-img"
+        data-images="assets/images/portfolio-img/portfolio-img1.png,
+        assets/images/portfolio-img/portfolio-img2.png,
+        assets/images/portfolio-img/portfolio-img3.png,
+        assets/images/portfolio-img/portfolio-img4.png,
+        assets/images/portfolio-img/portfolio-img5.png,
+        assets/images/portfolio-img/portfolio-img6.png">
+
+        <div class="project-info">
+          <h3>Portfolio Website</h3>
+          <p>Personal portfolio showcasing projects, skills, creativity & experience</p>
+
+          <div class="project-links">
+            <a href="https://oscar-lee01.github.io/oscarlee/" target="_blank">Live</a>
+            <a href="https://github.com/Oscar-Lee01/my-portfolio" target="_blank">Code</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ABOUT -->
+  <section id="about" class="about fade-in">
+    <h2>About Me</h2>
+    <p>
+      I'm a frontend developer focused on building clean, responsive,
+      user-friendly web applications with JavaScript, MERN STACK and 
+      other languages and frameworks with modern UI/UX.
+    </p>
+    
+    <p>
+      I love turning ideas into amazing products with attention to detail, performance and usability.
+    </p>
+
+    <p>
+      I recently built projects like a Weather app with API integration 
+      and a Productivity-focused Pomodoro timer with advanced UI features.
+    </p>
+  </section>
+
+
+  <!-- SKILLS -->
+  <section id="skills" class="skills fade-in">
+    <h2>Skills</h2>
+
+    <div class="skills-grid">
+
+      <div>
+        <h3>Frontend</h3>
+        <div class="skill">
+          HTML <i class="fab fa-html5"></i>
+        </div>
+
+        <div class="skill">
+          CSS <i class="fab fa-css3-alt"></i>
+        </div>
+
+        <div class="skill">
+          JavaScript <i class="fab fa-js"></i>
+        </div>
+
+        <div class="skill">
+          MERN Stack <i class="fab fa-react"></i>
+        </div>
+
+      </div>
+
+      <div>
+        <h3>Tools</h3>
+
+        <div class="skill">
+          Git <i class="fab fa-git"></i>
+        </div>
+
+        <div class="skill">
+          Github <i class="fab fa-github"></i>
+        </div>
+
+        <div class="skill">
+          VS Code <i class="fab fa-"></i>
+        </div>
+
+      </div>
+
+      <div>
+        <h3>Concepts</h3>
+        <p>
+          Responsive Design
+        </p>
+        <p>
+          API Integration
+        </p>
+        <p>
+          State Management
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact fade-in">
+    <h2>Contact</h2>
+
+    <p>Let's discuss oppurtunities</p>
+    <div class="contact-links">
+      <a href="mailto:oscaradedeji1@gmail.com">
+        <i class="fas fa-envelope"></i>
+      </a>
+      <a href="https://github.com/oscar-lee01" target="_blank">
+        <i class="fab fa-github"></i>
+      </a>
+      <a href="https://linkedin.com/in/oscar-adedeji-64057b376" target="_blank">
+        <i class="fab fa-linkedin"></i>
+      </a>
+      <a href="https://x.com/Grean_Arrow" target="_blank">
+        <i class="fab fa-x-twitter"></i>
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <!-- MODAL -->
+  <div id="projectModal" class="modal">
+
+    <span class="close-btn">&times;</span>
+
+    <img class="modal-content" id="modalImg">
+
+    <!-- Navigation -->
+    <button class="nav prev">&#10094;</button>
+    <button class="nav next">&#10095;</button>
+
+  </div>
+
+
+  <script src="js/app.js"></script>
+
+
+</body>
+</html>
