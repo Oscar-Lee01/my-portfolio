@@ -387,7 +387,7 @@ html {
   display: inline-block;
   width: 50%;
 
-  font-size: 12px;
+  font-size: 11px;
   text-align: right;
   margin-top: 30px;
   margin-left: 50%;
@@ -456,7 +456,24 @@ html {
   font-size: 15px;
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 2fr));
-  gap: 20px;
+  gap: 30px;
+
+  /* grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); */
+  /* grid-template-columns: repeat(2, 1fr); */
+  /* gap: 30px; */
+  margin-top: 40px;
+}
+
+/* For Mobile */
+@media  (max-width: 768px) {
+.skills-grid {
+  display: grid;
+  /* grid-template-columns: 3fr; */
+  grid-template-columns: repeat(auto-fit, minmax(200px, 2fr));
+
+  gap: 30px;
+  margin-top: 40px;
+}
 }
 
 .skills-grid h3 {
