@@ -279,10 +279,23 @@ html {
   margin-top: 60px;
 }
 
+/* For Desktop */
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 20px;
+  /* grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); */
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  margin-top: 40px;
+}
+
+/* For Mobile */
+@media  (max-width: 768px) {
+.projects-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+  margin-top: 40px;
+}
 }
 
 .project-card {
@@ -364,11 +377,26 @@ html {
 }
 
 .project-info p {
+  text-align: left;
   font-size: 14px;
   opacity: 0.8;
   margin-bottom: 10px;
 }
 
+.project-tools {
+  display: inline-block;
+  width: 50%;
+
+  font-size: 12px;
+  text-align: right;
+  margin-top: 30px;
+  margin-left: 50%;
+  margin-bottom: 20px;
+  background: #000000;
+  padding: 5px;
+  /* max-width: fit-content; */
+
+}
 
 /* MODAL BACKGROUND */
 .modal {
@@ -427,7 +455,7 @@ html {
 .skills-grid {
   font-size: 15px;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(200px, 2fr));
   gap: 20px;
 }
 
@@ -435,12 +463,20 @@ html {
   padding: 6px;
 }
 
+.skills-grid p{
+  margin-top: 20px;
+  text-align: center;
+}
+
 .skills h2 {
   padding: 6px;
+  margin-bottom: 20px;
+
 }
 
 .skill {
   text-align: center;
+  margin-top: 20px;
 }
 
 .skill i {
